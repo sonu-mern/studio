@@ -1,0 +1,8 @@
+{
+  "name": "Soulfull Music Studio & Academy",
+  "description": "A premium music learning space and recording studio website featuring a modern dark aesthetic with glassmorphism, neon gradients, and a multi-step booking system.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
