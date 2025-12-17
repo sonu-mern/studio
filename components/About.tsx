@@ -6,17 +6,17 @@ import { Award, Target, Heart } from 'lucide-react';
 const About: React.FC = () => {
   const highlights = [
     {
-      icon: <Award className="w-10 h-10 text-blue-400" />,
+      icon: <Award className="w-6 h-6 text-blue-400" />,
       title: 'Expert Mentors',
       desc: 'Industry veterans who have produced for the world\'s top labels.'
     },
     {
-      icon: <Target className="w-10 h-10 text-purple-500" />,
+      icon: <Target className="w-6 h-6 text-purple-500" />,
       title: 'Performance DNA',
       desc: 'Curriculum built for the stage. From small rooms to global arenas.'
     },
     {
-      icon: <Heart className="w-10 h-10 text-teal-400" />,
+      icon: <Heart className="w-6 h-6 text-teal-400" />,
       title: 'Soulful Craft',
       desc: 'We nurture the artist within, finding the unique resonance in your sound.'
     }
@@ -52,11 +52,13 @@ const About: React.FC = () => {
                 <motion.div 
                   key={i}
                   whileHover={{ y: -10 }}
-                  className="p-8 md:p-10 rounded-[2.5rem] bg-white/5 border border-white/5 shadow-sm hover:shadow-2xl hover:bg-white/10 transition-all group"
+                  className="p-6 md:p-8 rounded-[2.5rem] bg-white/5 border border-white/5 shadow-sm hover:shadow-2xl hover:bg-white/10 transition-all group flex flex-col justify-start items-start min-h-[20rem] md:min-h-[26rem] overflow-hidden"
                 >
-                  <div className="mb-6 md:mb-8 transform group-hover:scale-110 transition-transform">{item.icon}</div>
-                  <h3 className="font-black text-xs md:text-sm uppercase tracking-widest mb-4 text-white">{item.title}</h3>
-                  <p className="text-xs text-slate-500 leading-relaxed">{item.desc}</p>
+                  <div className="mb-6 md:mb-8 w-14 h-14 rounded-full bg-white/3 flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                    {item.icon}
+                  </div>
+                  <h6 className="font-black text-lg md:text-xl leading-tight uppercase tracking-wider mb-4 text-white break-normal">{item.title}</h6>
+                  <p className="text-sm md:text-base text-slate-500 leading-relaxed">{item.desc}</p>
                 </motion.div>
               ))}
             </div>
